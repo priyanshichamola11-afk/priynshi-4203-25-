@@ -1,0 +1,2309 @@
+<!DOCTYPE>
+<html lang="en">
+<head>
+ 
+	<title> Singele Dimension Array </title>
+	<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<header>
+   
+      <marquee direction="left" loop="" behavior=scroll >Unwrap the Magic of Programming
+            with C++ Language – Enchance Your Skills With Programming</marquee>
+    
+
+
+<div class="header">
+    <nav>
+        <ul>   
+            <li><strong>Practice Question</strong></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</div>
+
+
+    
+</header>
+
+
+<!--1 question of Singele Dimension Array -->
+<div class="ques">
+
+
+<ol>
+    <li><h3>Enter an array from user and display all the value?</h3></li>
+<button onclick="Code('code1')">Show code</button>
+<pre id="code1" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+    cout<<"enter the size for the array: ";
+    cin>>x;
+int arr[x];
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+cout<<"array is: "<<endl;
+for(int i=1;i<=x;i++){
+cout<<arr[i]<<endl;
+}
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size for the array: 4
+enter the elements: 5
+enter the elements: 10
+enter the elements: 15
+enter the elements: 20
+array is:
+5
+10
+15
+20
+
+</pre>
+</ol>
+</div>
+
+<!--2 question of Single-dimension Array -->
+<div class="ques">
+    <ol start="2">
+
+    <li><h3>Enter an array from user and print the array in reverse order ?</h3><br></li>
+<button onclick="Code('code2')">Show code</button>
+<pre id="code2" style="display:none;">
+    <xmp>
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+    cout<<"enter the size for the array: ";
+    cin>>x;
+int arr[x];
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+cout<<"reversed array is: "<<endl;
+for(int i=x;i>=1;i--){
+cout<<arr[i]<<endl;
+}
+    return 0;
+}
+</xmp>
+ 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size for the array: 5
+enter the elements: 1
+enter the elements: 2
+enter the elements: 3
+enter the elements: 4
+enter the elements: 5
+
+reversed array is:
+5
+4
+3
+2
+1
+
+
+</pre>
+</div>
+
+<!--3 question of Single-dimension Array -->
+<div class="ques">
+    <ol start="3">
+<li ><h3>Enter an array from user and copy the array into second array?
+</h3></li>
+
+<button onclick="Code('code3')">Show code</button>
+<pre id="code3" style="display:none;">
+    <xmp>
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+int arr2[x];
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i]; 
+    arr2[i]=arr[i];
+}
+cout<<"copied array is: "<<endl;
+for(int i=1;i<=x;i++){
+cout<<arr2[i]<<endl;
+}
+
+
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 4
+enter the elements: 10
+enter the elements: 20
+enter the elements: 30
+enter the elements: 40
+ 
+copied array is:
+10
+20
+30
+40
+
+</pre>
+</ol>   
+</div>
+
+
+<!--4 question of Strings -->
+<div class="ques">
+    <ol start="4">
+<li ><h3>Enter an array from user and copy it into another array in reverse order?</h3></li>
+
+<button onclick="Code('code4')">Show code</button>
+<pre id="code4" style="display:none;">
+    <xmp>
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+int arr2[x];
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i]; 
+    arr2[i]=arr[i];
+}
+cout<<"copied array is: "<<endl;
+for(int i=x;i>=1;i--){
+cout<<arr2[i]<<endl;
+}
+
+    return 0;
+}
+
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 5
+enter the elements: 1
+enter the elements: 2
+enter the elements: 3
+enter the elements: 4
+enter the elements: 5
+
+copied array is:
+5
+4
+3
+2
+1
+
+
+</pre>
+</ol>   
+</div>
+
+<!--5 question of Strings -->
+<div class="ques">
+
+
+<ol start="5">
+    <li><h3>Enter an array from user and print the number which is even ?</h3></li>
+<button onclick="Code('code5')">Show code</button>
+<pre id="code5" style="display:none;">
+    <xmp>
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+
+for(int i=1;i<=x;i++){
+ cout<<"enter the elements: ";
+    cin>>arr[i]; 
+}
+cout<<"even numbers are: "<<endl;
+for(int i=1;i<=x;i++){
+    if(i%2==0){
+        cout<<arr[i]<<endl;
+    }
+}
+
+
+    return 0;
+
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 5
+enter the elements: 1
+enter the elements: 2
+enter the elements: 3
+enter the elements: 4
+enter the elements: 5
+
+even numbers are:
+2
+4
+
+
+</pre>
+</ol>
+</div>
+
+<!--6 question of Strings -->
+<div class="ques">
+
+
+<ol start="6">
+    <li><h3>Enter an array from user and print the number which is positive ?</h3></li>
+<button onclick="Code('code6')">Show code</button>
+<pre id="code6" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+  int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+
+for(int i=1;i<=x;i++){
+   cout<<"enter the elements: ";
+    cin>>arr[i]; 
+}
+cout<<"even numbers are: "<<endl;
+for(int i=1;i<=x;i++){
+    if(arr[i]>=0){
+        cout<<arr[i]<<endl;
+    }
+}
+
+return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 5
+enter the elements: -1
+enter the elements: 2
+enter the elements: -3
+enter the elements: 4
+enter the elements: 0
+
+even numbers are:
+2
+4
+0
+
+</pre>
+</ol>
+</div>
+
+
+<!--7 question of Strings -->
+<div class="ques">
+
+
+<ol start="7">
+    <li><h3>Enter an array from user and square all the values of array ?</h3></li>
+<button onclick="Code('code7')">Show code</button>
+<pre id="code7" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+ int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+
+for(int i=1;i<=x;i++){
+   cout<<"enter the elements: ";
+    cin>>arr[i]; 
+}
+cout<<"squre is: "<<endl;
+for(int i=1;i<=x;i++){
+    arr[i]=arr[i]*arr[i];
+}
+cout<<"square of the array is: "<<endl;
+for(int i=1;i<=x;i++){
+    cout<<arr[i]<<endl;
+}
+    return 0;
+
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 4
+enter the elements: 1
+enter the elements: 2
+enter the elements: 3
+enter the elements: 4
+
+squre is:
+square of the array is:
+1
+4
+9
+16
+
+</pre>
+</ol>
+</div>
+
+<!--8 question of Strings -->
+<div class="ques">
+
+
+<ol start="8">
+    <li><h3>Enter an array from user and find maximum and minimum value?</h3></li>
+<button onclick="Code('code8')">Show code</button>
+<pre id="code8" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+int max=arr[1];
+int min=arr[1];
+for(int i=1;i<=x;i++){
+    if(arr[i]>max){
+        max=arr[i];
+    }
+    if(arr[i]<min){
+        min=arr[i];
+    }
+}
+cout<<"maximum value is: "<<max<<endl;
+cout<<"minimum value is: "<<min<<endl;
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 5
+enter the elements: 10
+enter the elements: 3
+enter the elements: 25
+enter the elements: 7
+enter the elements: 15
+
+maximum value is: 25
+minimum value is: 3
+
+</pre>
+</ol>
+</div>
+
+
+<!--9 question of Strings -->
+<div class="ques">
+
+
+<ol start="9">
+    <li><h3>Enter an array from user and find the k-th smallest value?</h3></li>
+<button onclick="Code('code9')">Show code</button>
+<pre id="code9" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+    int x,k;
+    cout<<"enter the size of array: ";
+    cin>>x;
+    int arr[x];
+    for(int i=0;i<x;i++){
+      cout<<"enter the elements: ";
+        cin>>arr[i];
+    }
+    cout<<"enter value of k: ";
+    cin>>k;
+    for(int i=0;i<x-1;i++){
+        for(int j=0;j<x-i-1;j++){
+            if(arr[j] > arr[j+1]){
+                int temp = arr[j];
+                arr[j] = arr[j+1];
+                arr[j+1] = temp;
+            }
+        }
+    }
+    if(k>0 && k<=x){
+        cout<<"K-th smallest element is: "<<arr[k-1];
+    }
+        else{
+        cout<<"Invalid value of k";
+        }
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 5
+enter the elements: 7
+enter the elements: 2
+enter the elements: 9
+enter the elements: 4
+enter the elements: 1
+enter value of k: 3
+
+ K-th smallest element is: 4
+
+</pre>
+</ol>
+</div>
+
+
+<!--10 question of Strings -->
+<div class="ques">
+
+
+<ol start="10">
+    <li><h3>Enter an array from user and add all values ?</h3></li>
+<button onclick="Code('code10')">Show code</button>
+<pre id="code10" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+int add=0;
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+for(int i=1;i<=x;i++){
+    add=add+arr[i];
+}
+cout<<"addtion is: "<<add;
+
+return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 5
+enter the elements: 1
+enter the elements: 2
+enter the elements: 3
+enter the elements: 4
+enter the elements: 5
+
+ addtion is: 15
+
+</pre>
+</ol>
+</div>
+
+
+<!--11 question of Strings -->
+<div class="ques">
+
+
+<ol start="11">
+    <li><h3>Enter an array from user and find the duplicate values?
+</h3></li>
+<button onclick="Code('code11')">Show code</button>
+<pre id="code11" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+for(int i=0;i<x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+for(int i=0;i<x;i++){
+    for(int j=i+1;j<x;j++){
+    if(arr[i]==arr[j]){
+       cout<<"duplicate values are: "<<arr[i]<<endl;
+       break;
+    }
+}
+}
+
+return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 6
+enter the elements: 1
+enter the elements: 2
+enter the elements: 2
+enter the elements: 3
+enter the elements: 1
+enter the elements: 4
+
+duplicate values are: 2
+duplicate values are: 1
+
+</pre>
+</ol>
+</div>
+
+
+<!--12 question of Strings -->
+<div class="ques">
+
+
+<ol>
+    <li><h3>Enter an array from user and remove the duplicate values and fill with zero?</h3></li>
+<button onclick="Code('code12')">Show code</button>
+<pre id="code12" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+for(int i=0;i<x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+for(int i=0;i<x;i++){
+    for(int j=i+1;j<x;j++){
+    if(arr[i]==arr[j]){
+       arr[j]=0;
+    }
+}
+}
+  for(int i=0;i<x;i++){
+    cout<<arr[i];
+}
+return 0;
+}
+</xmp>  
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 6
+enter the elements: 1
+enter the elements: 2
+enter the elements: 2
+enter the elements: 3
+enter the elements: 1
+enter the elements: 4
+
+123004
+
+</pre>
+</ol>
+</div>
+
+<!--13 question of Strings -->
+<div class="ques">
+    <ol start="13">
+
+    <li><h3>Enter an array from user and count the duplicate values?</h3><br></li>
+<button onclick="Code('code13')">Show code</button>
+<pre id="code13" style="display:none;">
+    <xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+int count=0;
+for(int i=0;i<x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+for(int i=0;i<x;i++){
+    for(int j=i+1;j<x;j++){
+    if(arr[i]==arr[j]){
+       count=arr[j];
+    }
+}
+}
+cout<<"no. of the duplicate values is: "<<endl;
+  cout<<count;
+return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+ enter the size of array: 6
+enter the elements: 1
+enter the elements: 2
+enter the elements: 2
+enter the elements: 3
+enter the elements: 1
+enter the elements: 4
+
+no. of the duplicate values is:
+2
+
+
+</pre>
+</div>
+
+<!--14 question of Strings -->
+<div class="ques">
+    <ol start="14">
+<li ><h3>Enter an array from user and print all possible combinations of the elements?
+</h3></li>
+
+<button onclick="Code('code14')">Show code</button>
+<pre id="code14" style="display:none;">
+    <xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+int count=0;
+for(int i=0;i<x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+for(int i=0;i<x;i++){
+    for(int j=i+1;j<x;j++){
+    cout<<arr[i]<<" "<<arr[j]<<endl;
+}
+}
+ 
+return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 4
+enter the elements: 1
+enter the elements: 2
+enter the elements: 3
+enter the elements: 4
+
+1 2
+1 3
+1 4
+2 3
+2 4
+3 4
+</pre>
+</ol>   
+</div>
+
+
+<!--15 question of Strings -->
+<div class="ques">
+    <ol start="15">
+<li ><h3>Enter an array from user and print all the palindrome numbers?</h3></li>
+
+<button onclick="Code('code15')">Show code</button>
+<pre id="code15" style="display:none;">
+    <xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+int count=0;
+for(int i=0;i<x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+for(int i=0;i<x;i++){
+  int num=arr[i];
+int y=num;
+int rev=0;
+int r;
+ while(num!=0){
+    r=num%10;
+    rev=rev*10+r;
+    num=num/10;
+ }
+
+ if(y==rev){
+    cout<<"palindromer number is: "<<y<<endl;
+ }
+}
+ 
+return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 5
+enter the elements: 121
+enter the elements: 45
+enter the elements: 131
+enter the elements: 22
+enter the elements: 10
+
+palindromer number is: 121
+palindromer number is: 131
+palindromer number is: 22
+
+</pre>
+</ol>   
+</div>
+
+<!--16 question of Strings -->
+<div class="ques">
+
+
+<ol start="16">
+    <li><h3>Enter two arrays from the user and check they are same or not?</h3></li>
+<button onclick="Code('code16')">Show code</button>
+<pre id="code16" style="display:none;">
+    <xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+int arr2[x];
+int count=0;
+for(int i=0;i<x;i++){
+    cout<<"enter the 1st array elements: ";
+    cin>>arr[i];
+}
+for(int i=0;i<x;i++){
+    cout<<"enter the 2nd array elements: ";
+    cin>>arr2[i];
+}
+ for(int i=0;i<x;i++){
+if(arr[i]!=arr2[i]){
+   count++;
+}
+ }
+if(count==x){
+cout<<"both are same";
+}else{
+    cout<<"both are not same ";
+}
+return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 3
+enter the 1st array elements: 1
+enter the 1st array elements: 2
+enter the 1st array elements: 3
+enter the 2nd array elements: 1
+enter the 2nd array elements: 2
+enter the 2nd array elements: 3
+
+ both are not same
+
+
+</pre>
+</ol>
+</div>
+
+<!--17 question of Strings -->
+<div class="ques">
+
+
+<ol start="17">
+    <li><h3>Merge the two sorted arrays into one array but in sorted order?</h3></li>
+<button onclick="Code('code17')">Show code</button>
+<pre id="code17" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x,y;
+cout<<"enter size of 1st array: ";
+cin>>x;
+cout<<"enter size of 2nd array: ";
+cin>>y;
+int arr[x];
+int arr2[y];
+int arr3[x+y];
+for(int i=0;i<x;i++){
+    cout<<"enter elements of 1st array: ";
+    cin>>arr[i];
+}
+for(int i=0;i<y;i++){
+    cout<<"enter elements of 2nd array: ";
+    cin>>arr2[i];
+}
+int i=0,j=0,k=0;
+while(i<x && j<y){
+    if(arr[i]<arr2[j]){
+        arr3[k]=arr[i];
+        i++;
+    }
+    else{
+        arr3[k]=arr2[j];
+        j++;
+    }
+    k++;
+}
+while(i<x){
+    arr3[k]=arr[i];
+    i++;
+    k++;
+}
+while(j<y){
+    arr3[k]=arr2[j];
+    j++;
+    k++;
+}
+cout<<"merged array: ";
+for(int i=0;i<x+y;i++){
+    cout<<arr3[i]<<" ";
+}
+return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter size of 1st array: 3
+enter size of 2nd array: 3
+enter elements of 1st array: 1
+enter elements of 1st array: 3
+enter elements of 1st array: 5
+enter elements of 2nd array: 2
+enter elements of 2nd array: 4
+enter elements of 2nd array: 6
+
+merged array: 1 2 3 4 5 6
+
+</pre>
+</ol>
+</div>
+
+
+<!--18 question of Strings -->
+<div class="ques">
+
+
+<ol start="18">
+    <li><h3>Find the local minima in the array? (An element in an array is a local minima if it less than the element after it, and the element before it)
+?</h3></li>
+<button onclick="Code('code18')">Show code</button>
+<pre id="code18" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+for(int i=0;i<x;i++){
+    cout<<"enter array elements: ";
+    cin>>arr[i];
+}
+cout<<"local minima elements are: ";
+for(int i=1;i<x-1;i++){
+    if(arr[i]<arr[i-1]&&arr[i]<arr[i+1]){
+        cout<<arr[i]<<" ";
+    }
+}
+return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 5
+enter array elements: 5
+enter array elements: 2
+enter array elements: 8
+enter array elements: 1
+enter array elements: 9
+
+local minima elements are: 2 1
+
+</pre>
+</ol>
+</div>
+
+<!--19 question of Strings -->
+<div class="ques">
+
+
+<ol start="19">
+    <li><h3>Find the local maxima in the array? (An element in an array is a local maxima if it greater than the element after it, and the element before it)
+</h3></li>
+<button onclick="Code('code19')">Show code</button>
+<pre id="code19" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+for(int i=0;i<x;i++){
+    cout<<"enter array elements: ";
+    cin>>arr[i];
+}
+cout<<"local maxima elements are: ";
+for(int i=1;i<x-1;i++){
+    if(arr[i]>arr[i-1]&&arr[i]>arr[i+1]){
+        cout<<arr[i]<<" ";
+    }
+}
+return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 5
+enter array elements: 5
+enter array elements: 2
+enter array elements: 8
+enter array elements: 1
+enter array elements: 9
+
+local maxima elements are: 8
+
+</pre>
+</ol>
+</div>
+
+
+<!--20 question of Strings -->
+<div class="ques">
+
+
+<ol start="20">
+    <li><h3>Program to Find Smallest Number in an array</h3></li>
+<button onclick="Code('code20')">Show code</button>
+<pre id="code20" style="display:none;">
+<xmp>
+#include < iostream >
+using namespace std;
+
+int main() {
+    int n;
+
+    cout << "Enter number of elements: ";
+    cin >> n;
+
+    int arr[n];
+
+    cout << "Enter elements:\n";
+    for (int i = 0; i < n; i++) {
+        cin >> arr[i];
+    }
+
+    int min = arr[0];  
+
+    for (int i = 1; i < n; i++) {
+        if (arr[i] < min) {
+            min = arr[i];
+        }
+    }
+
+    cout << "Smallest element is: " << min;
+
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+Enter number of elements: 5
+Enter 5 elements:
+10 25 5 40 15
+
+ Smallest element is: 5
+
+
+</pre>
+</ol>
+</div>
+
+
+<!--21 question of Strings -->
+<div class="ques">
+
+
+<ol start="21">
+    <li><h3>Program to copy all elements of one array into another array?</h3></li>
+<button onclick="Code('code21')">Show code</button>
+<pre id="code21" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+        int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+int arr2[x];
+for(int i=0;i<x;i++){
+    cout<<"enter array elements: ";
+    cin>>arr[i];
+}
+cout<<"copied array is: "<<endl;
+for(int i=0;i<x;i++){
+    arr2[i]=arr[i];
+    cout<<arr2[i]<<" ";
+}
+
+return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 4
+enter array elements: 10
+enter array elements: 20
+enter array elements: 30
+enter array elements: 40
+
+copied array is:
+10 20 30 40
+
+</pre>
+</ol>
+</div>
+
+
+<!--22 question of Strings -->
+<div class="ques">
+
+
+<ol start="22">
+    <li><h3>Program to find the frequency of each element in the array</h3></li>
+<button onclick="Code('code22')">Show code</button>
+<pre id="code22" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+        int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+for(int i=0;i<x;i++){
+    cout<<"enter array elements: ";
+    cin>>arr[i];
+}
+cout<<"frequency is: "<<endl;
+for(int i=0;i<x;i++){
+    int f=0;
+        for(int j=0;j<x;j++){ 
+            if(arr[i]==arr[j]){
+       f++; 
+        }
+    }
+    cout<<arr[i]<<"="<<f<<endl;
+}
+
+
+return 0;
+}
+    
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 5
+enter array elements: 1
+enter array elements: 2
+enter array elements: 2
+enter array elements: 3
+enter array elements: 1
+
+frequency is:
+1=2
+2=2
+2=2
+3=1
+1=2
+
+</pre>
+</ol>
+</div>
+
+
+<!--23 question of Strings -->
+<div class="ques">
+
+
+<ol start="23">
+    <li><h3>Program to left rotate the elements of an array?</h3></li>
+<button onclick="Code('code23')">Show code</button>
+<pre id="code23" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+    cout<<"enter the size for the array: ";
+    cin>>x;
+int arr[x];
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+cout<<"left rotate is: "<<endl;
+for(int i=x;i>=1;i--){
+cout<<arr[i]<<" ";
+}
+    return 0;
+}
+
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size for the array: 5
+enter the elements: 1
+enter the elements: 2
+enter the elements: 3
+enter the elements: 4
+enter the elements: 5
+
+left rotate is:
+5 4 3 2 1
+
+</pre>
+</ol>
+</div>
+
+
+<!--24 question of Strings -->
+<div class="ques">
+
+
+<ol start="24">
+    <li><h3>Program to print the duplicate elements of an array?</h3></li>
+<button onclick="Code('code24')">Show code</button>
+<pre id="code24" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+    cout<<"enter the size for the array: ";
+    cin>>x;
+int arr[x];
+int d;
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+cout<<"duplicate values are: ";
+for(int i=0;i<x;i++){
+    if(arr[i]==arr[i]){
+         for(int j=i+1;j<x;j++){
+            if(arr[i]==arr[j]){
+        d=arr[i];
+        cout<<d<<endl;
+         }
+    }}
+}
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size for the array: 6
+enter the elements: 1
+enter the elements: 2
+enter the elements: 2
+enter the elements: 3
+enter the elements: 1
+enter the elements: 4
+
+duplicate values are:
+2
+1
+
+</pre>
+</ol>
+</div>
+
+
+<!--25 question of Strings -->
+<div class="ques">
+
+
+<ol start="25">
+    <li><h3>Program to print the elements of an array?</h3></li>
+<button onclick="Code('code25')">Show code</button>
+<pre id="code25" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+    cout<<"enter the size for the array: ";
+    cin>>x;
+int arr[x];
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+cout<<"elements of the array are: "<<endl;
+for(int i=1;i<=x;i++){
+cout<<arr[i]<<endl;
+}
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size for the array: 4
+enter the elements: 10
+enter the elements: 20
+enter the elements: 30
+enter the elements: 40
+
+elements of the array are:
+10
+20
+30
+40
+
+</pre>
+</ol>
+</div>
+
+
+
+<!--26 question of Strings -->
+<div class="ques">
+
+
+<ol start="26">
+    <li><h3>Program to print the elements of an array in reverse order?</h3></li>
+<button onclick="Code('code26')">Show code</button>
+<pre id="code26" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+    cout<<"enter the size for the array: ";
+    cin>>x;
+int arr[x];
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+cout<<"reversed array is: "<<endl;
+for(int i=x;i>=1;i--){
+cout<<arr[i]<<endl;
+}
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size for the array: 4
+enter the elements: 10
+enter the elements: 20
+enter the elements: 30
+enter the elements: 40
+
+reversed array is:
+40
+30
+20
+10
+
+</pre>
+</ol>
+</div>
+
+
+
+<!--27 question of Strings -->
+<div class="ques">
+
+
+<ol start="27">
+    <li><h3>Program to print the elements of an array present on even position</h3></li>
+<button onclick="Code('code27')">Show code</button>
+<pre id="code27" style="display:none;">
+<xmp>
+ #include<iostream>
+using namespace std;
+int main(){
+    int x;
+    cout<<"enter the size for the array: ";
+    cin>>x;
+int arr[x];
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+cout<<"elements present on the even position: "<<endl;
+for(int i=1;i<=x;i++){
+    if(i%2==0){
+     cout<<arr[i]<<endl;   
+    }
+
+}
+    return 0;
+}
+
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size for the array: 5
+enter the elements: 10
+enter the elements: 20
+enter the elements: 30
+enter the elements: 40
+enter the elements: 50
+
+elements present on the even position:
+20
+40
+
+</pre>
+</ol>
+</div>
+
+<!--28 question of Strings -->
+<div class="ques">
+
+
+<ol start="28">
+    <li><h3>Program to print the elements of an array present on odd position</h3></li>
+<button onclick="Code('code28')">Show code</button>
+<pre id="code28" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+    cout<<"enter the size for the array: ";
+    cin>>x;
+int arr[x];
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+cout<<"elements present on the odd position: "<<endl;
+for(int i=1;i<=x;i++){
+    if(i%2!=0){
+     cout<<arr[i]<<endl;   
+    }
+
+}
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size for the array: 5
+enter the elements: 10
+enter the elements: 20
+enter the elements: 30
+enter the elements: 40
+enter the elements: 50
+
+elements present on the odd position:
+10
+30
+50
+
+</pre>
+</ol>
+</div>
+
+
+<!--29 question of Strings -->
+<div class="ques">
+
+
+<ol start="29">
+    <li><h3>Program to print the largest element in an array</h3></li>
+<button onclick="Code('code29')">Show code</button>
+<pre id="code29" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+int l=arr[1];
+for(int i=1;i<=x;i++){
+    if(arr[i]>l){
+        l=arr[i];
+    }
+}
+cout<<"largest element is: "<<l<<endl;
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 5
+enter the elements: 10
+enter the elements: 25
+enter the elements: 5
+enter the elements: 40
+enter the elements: 15
+
+largest element is: 40
+
+
+</pre>
+</ol>
+</div>
+
+
+<!--30 question of Strings -->
+<div class="ques">
+
+
+<ol start="30">
+    <li><h3>Program to print the smallest element in an array</h3></li>
+<button onclick="Code('code30')">Show code</button>
+<pre id="code30" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+int s=arr[1];
+for(int i=1;i<=x;i++){
+    if(arr[i]<s){
+        s=arr[i];
+    }
+}
+cout<<"smallest element is: "<<s<<endl;
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 5
+enter the elements: 10
+enter the elements: 25
+enter the elements: 5
+enter the elements: 40
+enter the elements: 15
+
+smallest element is: 5
+
+
+</pre>
+</ol>
+</div>
+
+
+<!--31 question of Strings -->
+<div class="ques">
+
+
+<ol start="31">
+    <li><h3>Program to print the number of elements present in an array</h3></li>
+<button onclick="Code('code31')">Show code</button>
+<pre id="code31" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+int count;
+
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+cout<<"number of elements in the array: "<<x;
+return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 4
+enter the elements: 10
+enter the elements: 20
+enter the elements: 30
+enter the elements: 40
+
+ number of elements in the array: 4
+
+</pre>
+</ol>
+</div>
+
+<!--32 question of Strings -->
+<div class="ques">
+
+
+<ol start="32">
+    <li><h3>Program to print the sum of all the items of the array</h3></li>
+<button onclick="Code('code32')">Show code</button>
+<pre id="code32" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+int sum=0;
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+for(int i=1;i<=x;i++){
+    sum=arr[i]+sum;
+}
+cout<<"sum is: "<<sum;
+return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 5
+enter the elements: 1
+enter the elements: 2
+enter the elements: 3
+enter the elements: 4
+enter the elements: 5
+
+ sum is: 15
+
+</pre>
+</ol>
+</div>
+
+<!--33 question of Strings -->
+<div class="ques">
+
+
+<ol start="33">
+    <li><h3>Program to right rotate the elements of an array</h3></li>
+<button onclick="Code('code33')">Show code</button>
+<pre id="code33" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+    cout<<"enter the size for the array: ";
+    cin>>x;
+int arr[x];
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+cout<<"right rotate is: "<<endl;
+for(int i=x;i>=1;i--){
+cout<<arr[i]<<" ";
+}
+    return 0;
+}
+
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size for the array: 5
+enter the elements: 1
+enter the elements: 2
+enter the elements: 3
+enter the elements: 4
+enter the elements: 5
+
+right rotate is:
+5 4 3 2 1
+
+
+</pre>
+</ol>
+</div>
+
+<!--34 question of Strings -->
+<div class="ques">
+
+
+<ol start="34">
+    <li><h3>Program to sort the elements of an array in ascending order</h3></li>
+<button onclick="Code('code34')">Show code</button>
+<pre id="code34" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+    cout<<"enter the size for the array: ";
+    cin>>x;
+int arr[x];
+for(int i=0;i<x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+for(int i=0;i<x;i++){
+    for(int j=i+1;j<x;j++){
+        if(arr[i]>arr[j]){
+            int t=arr[i];
+            arr[i]=arr[j];
+            arr[j]=t;
+        }
+    }
+}
+cout<<"ascending order: ";
+for(int i=0;i<x;i++){
+    cout<<arr[i]<<" ";
+}
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size for the array: 5
+enter the elements: 5
+enter the elements: 2
+enter the elements: 4
+enter the elements: 1
+enter the elements: 3
+
+ascending order: 1 2 3 4 5
+
+</pre>
+</ol>
+</div>
+
+<!--35 question of Strings -->
+<div class="ques">
+
+
+<ol start="35">
+    <li><h3>Program to sort the elements of an array in descending order</h3></li>
+<button onclick="Code('code35')">Show code</button>
+<pre id="code35" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+    cout<<"enter the size for the array: ";
+    cin>>x;
+int arr[x];
+for(int i=0;i<x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+for(int i=0;i<x;i++){
+    for(int j=i+1;j<x;j++){
+        if(arr[i]<arr[j]){
+            int t=arr[i];
+            arr[i]=arr[j];
+            arr[j]=t;
+        }
+    }
+}
+cout<<"descending order: ";
+for(int i=0;i<x;i++){
+    cout<<arr[i]<<" ";
+}
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size for the array: 5
+enter the elements: 5
+enter the elements: 2
+enter the elements: 4
+enter the elements: 1
+enter the elements: 3
+
+descending order: 5 4 3 2 1
+
+</pre>
+</ol>
+</div>
+
+<!--36 question of Strings -->
+<div class="ques">
+
+
+<ol start="36">
+    <li><h3>Program to Find 3rd Largest Number in an array</h3></li>
+<button onclick="Code('code36')">Show code</button>
+<pre id="code36" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+    cout<<"enter the size of array: ";
+    cin>>x;
+    int arr[x];
+    for(int i=0;i<x;i++){
+        cout<<"enter the elements: ";
+        cin>>arr[i];
+    }
+    for(int i=0;i<x;i++){
+        for(int j=i+1;j<x;j++){
+            if(arr[i]>arr[j]){
+                int t=arr[i];
+                arr[i]=arr[j];
+                arr[j]=t;
+            }
+        }
+    }
+    cout<<"3rd largest element is: "<<arr[x-3];
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 5
+enter the elements: 10
+enter the elements: 40
+enter the elements: 30
+enter the elements: 20
+enter the elements: 50
+
+3rd largest element is: 30
+
+
+</pre>
+</ol>
+</div>
+
+<!--37 question of Strings -->
+<div class="ques">
+
+
+<ol start="37">
+    <li><h3>Program to Find 2nd Largest Number in an array</h3></li>
+<button onclick="Code('code37')">Show code</button>
+<pre id="code37" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+    cout<<"enter the size of array: ";
+    cin>>x;
+    int arr[x];
+    for(int i=0;i<x;i++){
+        cout<<"enter the elements: ";
+        cin>>arr[i];
+    }
+    for(int i=0;i<x;i++){
+        for(int j=i+1;j<x;j++){
+            if(arr[i]>arr[j]){
+                int t=arr[i];
+                arr[i]=arr[j];
+                arr[j]=t;
+            }
+        }
+    }
+    cout<<"2nd largest element is: "<<arr[x-2];
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 5
+enter the elements: 10
+enter the elements: 40
+enter the elements: 30
+enter the elements: 20
+enter the elements: 50
+
+2nd largest element is: 40
+
+</pre>
+</ol>
+</div>
+
+<!--38 question of Strings -->
+<div class="ques">
+
+
+<ol start="38">
+    <li><h3>Program to print the largest element in an array</h3></li>
+<button onclick="Code('code38')">Show code</button>
+<pre id="code38" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+int l=arr[1];
+for(int i=1;i<=x;i++){
+    if(arr[i]>l){
+        l=arr[i];
+    }
+}
+cout<<"largest element is: "<<l<<endl;
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 5
+enter the elements: 12
+enter the elements: 7
+enter the elements: 25
+enter the elements: 3
+enter the elements: 18
+
+largest element is: 25
+
+</pre>
+</ol>
+</div>
+
+<!--39 question of Strings -->
+<div class="ques">
+
+
+<ol start="39">
+    <li><h3>Program to Find 2nd Smallest Number in an array</h3></li>
+<button onclick="Code('code39')">Show code</button>
+<pre id="code39" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+    int x;
+    cout<<"enter the size of array: ";
+    cin>>x;
+    int arr[x];
+    for(int i=0;i<x;i++){
+        cout<<"enter the elements: ";
+        cin>>arr[i];
+    }
+    for(int i=0;i<x;i++){
+        for(int j=i+1;j<x;j++){
+            if(arr[i]<arr[j]){
+                int t=arr[i];
+                arr[i]=arr[j];
+                arr[j]=t;
+            }
+        }
+    }
+    cout<<"2nd smallest element is: "<<arr[x-2];
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 5
+enter the elements: 12
+enter the elements: 7
+enter the elements: 25
+enter the elements: 3
+enter the elements: 18
+
+ 2nd smallest element is: 7
+
+
+</pre>
+</ol>
+</div>
+
+
+<!--40 question of Strings -->
+<div class="ques">
+
+
+<ol start="40">
+    <li><h3>Program to Find Smallest Number in an array</h3></li>
+<button onclick="Code('code40')">Show code</button>
+<pre id="code40" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+int s=arr[1];
+for(int i=1;i<=x;i++){
+    if(arr[i]<s){
+        s=arr[i];
+    }
+}
+cout<<"largest element is: "<<s<<endl;
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 5
+enter the elements: 12
+enter the elements: 7
+enter the elements: 25
+enter the elements: 3
+enter the elements: 18
+
+largest element is: 3
+
+</pre>
+</ol>
+</div>
+
+
+<!--41 question of Strings -->
+<div class="ques">
+
+
+<ol start="41">
+    <li><h3>Program to Remove Duplicate Element in an array</h3></li>
+<button onclick="Code('code41')">Show code</button>
+<pre id="code41" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+for(int i=0;i<x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+cout<<"array is: "<<endl;
+for(int i=0;i<x;i++){
+    int c=0;
+    for(int j=i+1;j<x;j++){
+    if(arr[i]==arr[j]){
+     c++;
+    }
+}
+if(c==0){
+cout<<arr[i]<<endl;
+}
+}
+
+
+return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 6
+enter the elements: 1
+enter the elements: 2
+enter the elements: 2
+enter the elements: 3
+enter the elements: 1
+enter the elements: 4
+
+array is:
+2
+3
+1
+4
+
+</pre>
+</ol>
+</div>
+
+
+<!--42 question of Strings -->
+<div class="ques">
+
+
+<ol start="42">
+    <li><h3>Program to Print Odd and Even Numbers from an array</h3></li>
+<button onclick="Code('code42')">Show code</button>
+<pre id="code42" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"enter the size of the array: ";
+cin>>x;
+int arr[x];
+for(int i=0;i<x;i++){
+    cout<<"enter the array elements: ";
+    cin>>arr[i];
+}
+for(int i=0;i<x;i++){
+    if(arr[i]%2==0){
+        cout<<"even number are: "<<arr[i]<<endl;
+    }
+}
+cout<<"--------------------"<<endl;
+for(int i=0;i<x;i++){
+    if(arr[i]%2!=0){
+        cout<<"odd numbers are: "<<arr[i]<<endl;
+    }
+}
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of the array: 5
+enter the array elements: 1
+enter the array elements: 2
+enter the array elements: 3
+enter the array elements: 4
+enter the array elements: 5
+
+even number are: 2
+even number are: 4
+------------------
+
+odd numbers are: 1
+odd numbers are: 3
+odd numbers are: 5
+
+</pre>
+</ol>
+</div>
+
+
+<!--43 question of Strings -->
+<div class="ques">
+
+
+<ol start="43">
+    <li><h3>Write a C++ program to segregate all 0s on left side and all 1s on right side of a given array of 0s and 1s</h3></li>
+<button onclick="Code('code43')">Show code</button>
+<pre id="code43" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+int y;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+cout<<"array is: "<<endl;
+for(int i=1;i<=x;i++){
+if(arr[i]==0){
+    cout<<arr[i]<<" ";
+}
+}
+for(int i=1;i<=x;i++){
+if(arr[i]==1){
+    cout<<arr[i]<<" ";
+}
+}
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 6
+enter the elements: 0
+enter the elements: 1
+enter the elements: 0
+enter the elements: 1
+enter the elements: 1
+enter the elements: 0
+
+array is:
+0 0 0 1 1 1
+
+</pre>
+</ol>
+</div>
+
+
+<!--44 question of Strings -->
+<div class="ques">
+
+
+<ol start="44">
+    <li><h3>Write a C++ program to print all unique element in an array</h3></li>
+<button onclick="Code('code44')">Show code</button>
+<pre id="code44" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+cout<<"unique numbers are: "<<endl;
+for(int i=1;i<=x;i++){
+    int count=0;
+    for(int j=1;j<=x;j++){
+if(arr[i]==arr[j]){ 
+ count++;
+}
+    }
+    if(count==1){
+        cout<<arr[i]<<" ";
+    }
+
+}
+
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 6
+enter the elements: 1
+enter the elements: 2
+enter the elements: 2
+enter the elements: 3
+enter the elements: 4
+enter the elements: 4
+
+unique numbers are:
+1 3
+
+</pre>
+</ol>
+</div>
+
+
+<!--45 question of Strings -->
+<div class="ques">
+
+
+<ol start="45">
+    <li><h3>Write a C++ Program to Search Key Elements in an Array</h3></li>
+<button onclick="Code('code45')">Show code</button>
+<pre id="code45" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+int main(){
+int x,c=0;
+int y;
+cout<<"enter the size of array: ";
+cin>>x;
+int arr[x];
+
+for(int i=1;i<=x;i++){
+    cout<<"enter the elements: ";
+    cin>>arr[i];
+}
+cout<<"\n enter key element : ";
+cin>>y;
+for(int i=0;i<x;i++){
+    if(arr[i]==y){
+        cout<<"key element is found: "<<arr[i]<<endl;
+        c++;
+    }
+}
+if(c==0){
+    cout<<"no key element found";
+}
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter the size of array: 5
+enter the elements: 10
+enter the elements: 20
+enter the elements: 30
+enter the elements: 40
+enter the elements: 50
+
+enter key element: 30
+
+key element is found: 30
+
+</pre>
+</ol>
+</div>
+
+
+
+
+<script src="script.js"></script>
+</body>
+
+</html>
+
+
+
+</body>
+
+</html

@@ -1,0 +1,2081 @@
+<!DOCTYPE>
+<html lang="en">
+<head>
+ 
+	<title> Strings </title>
+	<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<header>
+   
+      <marquee direction="left" loop="" behavior=scroll >Unwrap the Magic of Programming
+            with C++ Language – Enchance Your Skills With Programming</marquee>
+    
+
+    
+<div class="header">
+    <nav>
+        <ul>   
+            <li><strong>Practice Question</strong></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</div>
+
+
+    
+</header>
+
+
+<!--1 question of Strings -->
+<div class="ques">
+
+
+<ol>
+    <li><h3>Program to Check Anagram?</h3></li>
+<button onclick="Code('code1')">Show code</button>
+<pre id="code1" style="display:none;">
+<xmp>
+#include <iostream>
+#include <algorithm>
+using namespace std;
+
+int main() {
+    string str1, str2;
+
+    cout << "Enter first string: ";
+    cin >> str1;
+
+    cout << "Enter second string: ";
+    cin >> str2;
+    if (str1.length() != str2.length()) {
+        cout << "Not Anagrams";
+        return 0;
+    }
+
+    sort(str1.begin(), str1.end());
+    sort(str2.begin(), str2.end());
+    if (str1 == str2)
+        cout << "Anagrams";
+    else
+        cout << "Not Anagrams";
+    return 0;
+}
+</xmp> 
+</pre>
+</ol>
+</div>
+
+<!--2 question of Strings -->
+<div class="ques">
+    <ol start="2">
+
+    <li><h3>Program to Swapping Pair of Characters?</h3><br></li>
+<button onclick="Code('code2')">Show code</button>
+<pre id="code2" style="display:none;">
+    <xmp>
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[50];
+    char temp;
+
+    cout<<"Enter string: ";
+    cin>>str;
+
+    for(int i=0; str[i]!='\0'; i=i+2)
+    {
+        if(str[i+1]!='\0')
+        {
+            temp = str[i];
+            str[i] = str[i+1];
+            str[i+1] = temp;
+        }
+    }
+
+    cout<<"After swapping: "<<str;
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: hello
+After swapping: ehllo
+</pre>
+</div>
+
+<!--3 question of Strings -->
+<div class="ques">
+    <ol start="3">
+<li ><h3>Program to Check if a String contains only digits?
+</h3></li>
+
+<button onclick="Code('code3')">Show code</button>
+<pre id="code3" style="display:none;">
+    <xmp>
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[50];
+    int i, flag = 1;
+
+    cout<<"Enter string: ";
+    cin>>str;
+
+    for(i=0; str[i]!='\0'; i++)
+    {
+        if(str[i]<'0' || str[i]>'9')
+        {
+            flag = 0;
+            break;
+        }
+    }
+
+    if(flag == 1)
+        cout<<"Only digits";
+    else
+        cout<<"Not only digits";
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Only digits
+</pre>
+</ol>   
+</div>
+
+
+<!--4 question of Strings -->
+<div class="ques">
+    <ol start="4">
+<li ><h3>Program to perform Deep Copy for String?</h3></li>
+
+<button onclick="Code('code4')">Show code</button>
+<pre id="code4" style="display:none;">
+    <xmp>
+#include <iostream>
+using namespace std;
+
+int main()
+ {
+    char a[100], b[100];
+    int i;
+
+    cout << "Enter string: ";
+    cin >> a;
+
+    for (i = 0; a[i] != '\0'; i++) {
+        b[i] = a[i];
+    }
+    b[i] = '\0';
+
+    cout << "Original: " << a << endl;
+    cout << "Copied: " << b << endl;
+
+    return 0;
+}
+</xmp>
+
+</pre>
+</ol>   
+</div>
+
+<!--5 question of Strings -->
+<div class="ques">
+
+
+<ol start="5">
+    <li><h3>Program to remove all occurrences of a given character from input String?</h3></li>
+<button onclick="Code('code5')">Show code</button>
+<pre id="code5" style="display:none;">
+    <xmp>
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[50], ch;
+    int i, j=0;
+
+    cout<<"Enter string: ";
+    cin>>str;
+
+    cout<<"Enter character to remove: ";
+    cin>>ch;
+
+    for(i=0; str[i]!='\0'; i++)
+    {
+        if(str[i] != ch)
+        {
+            str[j] = str[i];
+            j++;
+        }
+    }
+
+    str[j] = '\0';
+
+    cout<<"After removing: "<<str;
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: hello
+Enter character to remove: o
+After removing: hell
+</pre>
+</ol>
+</div>
+
+<!--6 question of Strings -->
+<div class="ques">
+
+
+<ol start="6">
+    <li><h3>Program to Add Characters to a String</h3></li>
+<button onclick="Code('code6')">Show code</button>
+<pre id="code6" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[50];
+    char ch;
+    int i;
+
+    cout<<"Enter string: ";
+    cin>>str;
+
+    cout<<"Enter character: ";
+    cin>>ch;
+
+    // find end of string
+    for(i=0; str[i] != '\0'; i++)
+    {
+        // just move forward
+    }
+
+    // add character
+    str[i] = ch;
+    i++;
+    str[i] = '\0';
+
+    cout<<"New string: "<<str;
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: bye
+Enter character: h
+New string: byeh
+</pre>
+</ol>
+</div>
+
+
+<!--7 question of Strings -->
+<div class="ques">
+
+
+<ol start="7">
+    <li><h3>Program to check whether a string is a Palindrome?</h3></li>
+<button onclick="Code('code7')">Show code</button>
+<pre id="code7" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[50];
+    int i, j, flag = 1;
+
+    cout<<"Enter string: ";
+    cin>>str;
+
+    // find length
+    for(i=0; str[i]!='\0'; i++);
+    
+    j = i - 1;
+
+    // check
+    for(i=0; i<j; i++, j--)
+    {
+        if(str[i] != str[j])
+        {
+            flag = 0;
+            break;
+        }
+    }
+
+    if(flag==1)
+        cout<<"Palindrome";
+    else
+        cout<<"Not Palindrome";
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: Neha
+Not Palindrome
+
+Enter string: madam
+Palindrome
+</pre>
+</ol>
+</div>
+
+<!--8 question of Strings -->
+<div class="ques">
+
+
+<ol start="8">
+    <li><h3>Program to Convert Enum to String.</h3></li>
+<button onclick="Code('code8')">Show code</button>
+<pre id="code8" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+enum Day { MON, TUE, WED };
+
+int main()
+{
+    int d;
+
+    cout<<"Enter number (0-2): ";
+    cin>>d;
+
+    if(d==0)
+        cout<<"MONDAY";
+    else if(d==1)
+        cout<<"TUESDAY";
+    else if(d==2)
+        cout<<"WEDNESDAY";
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter number (0-2): 2
+WEDNESDAY
+</pre>
+</ol>
+</div>
+
+
+<!--9 question of Strings -->
+<div class="ques">
+
+
+<ol start="9">
+    <li><h3>Program to count number of words in a String?</h3></li>
+<button onclick="Code('code9')">Show code</button>
+<pre id="code9" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[100];
+    int i, count = 1;
+
+    cout<<"Enter string: ";
+    cin.getline(str,100);
+
+    for(i=0; str[i] != '\0'; i++)
+    {
+        if(str[i] == ' ')
+            count++;
+    }
+
+    cout<<"Number of words: "<<count;
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: I am student
+Number of words: 3
+</pre>
+</ol>
+</div>
+
+
+<!--10 question of Strings -->
+<div class="ques">
+
+
+<ol start="10">
+    <li><h3>Program to count the total number of characters in a string</h3></li>
+<button onclick="Code('code10')">Show code</button>
+<pre id="code10" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[100];
+    int i, count = 0;
+
+    cout<<"Enter string: ";
+    cin.getline(str,100);
+
+    for(i=0; str[i] != '\0'; i++)
+    {
+        count++;
+    }
+
+    cout<<"Total characters: "<<count;
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: Hello
+Total characters: 5
+</pre>
+</ol>
+</div>
+
+
+<!--11 question of Strings -->
+<div class="ques">
+
+
+<ol start="11">
+    <li><h3>Program to count the total number of punctuation characters exists in a String
+</h3></li>
+<button onclick="Code('code11')">Show code</button>
+<pre id="code11" style="display:none;">
+<xmp>
+ #include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[100];
+    int i, count = 0;
+
+    cout<<"Enter string: ";
+    cin.getline(str,100);
+
+    for(i=0; str[i] != '\0'; i++)
+    {
+        if(str[i]=='.' || str[i]==',' || str[i]=='!' || 
+           str[i]=='?' || str[i]==';' || str[i]==':')
+        {
+            count++;
+        }
+    }
+
+    cout<<"Punctuation count: "<<count;
+
+    return 0;
+}
+
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: Hello, how are you?
+Punctuation count: 2
+</pre>
+</ol>
+</div>
+
+
+<!--12 question of Strings -->
+<div class="ques">
+
+
+<ol>
+    <li><h3>Program to count the total number of vowels and consonants in a string?</h3></li>
+<button onclick="Code('code12')">Show code</button>
+<pre id="code12" style="display:none;">
+<xmp>
+#include <iostream>
+using namespace std;
+
+int main() {
+    char str[100];
+    int i, vowels = 0, consonants = 0;
+
+    cout << "Enter a string: ";
+    cin.getline(str, 100);
+
+    for(i = 0; str[i] != '\0'; i++) {
+        // Check if character is alphabet
+        if((str[i] >= 'a' && str[i] <= 'z') || (str[i] >= 'A' && str[i] <= 'Z')) {
+            
+            if(str[i]=='a' || str[i]=='e' || str[i]=='i' || str[i]=='o' || str[i]=='u' ||
+               str[i]=='A' || str[i]=='E' || str[i]=='I' || str[i]=='O' || str[i]=='U') {
+                vowels++;
+            }
+            else {
+                consonants++;
+            }
+        }
+    }
+
+    cout << "Vowels: " << vowels << endl;
+    cout << "Consonants: " << consonants;
+
+    return 0;
+}
+</xmp> 
+</pre>
+</ol>
+</div>
+
+<!--13 question of Strings -->
+<div class="ques">
+    <ol start="13">
+
+    <li><h3>Program to determine whether a given string is palindrome?</h3><br></li>
+<button onclick="Code('code13')">Show code</button>
+<pre id="code13" style="display:none;">
+    <xmp>
+#include <iostream>
+using namespace std;
+
+int main() {
+    char str[100];
+    int i, len = 0;
+    bool isPalindrome = true;
+
+    cout << "Enter a string: ";
+    cin.getline(str, 100);
+
+    // Find length of string
+    while(str[len] != '\0') {
+        len++;
+    }
+
+    for(i = 0; i < len / 2; i++) {
+        if(str[i] != str[len - i - 1]) {
+            isPalindrome = false;
+            break;
+        }
+    }
+
+    if(isPalindrome)
+        cout << "String is Palindrome";
+    else
+        cout << "String is Not Palindrome";
+
+    return 0;
+}
+</xmp>
+</pre>
+</div>
+
+<!--14 question of Strings -->
+<div class="ques">
+    <ol start="14">
+<li ><h3>Program to determine whether one string is a rotation of another?
+</h3></li>
+
+<button onclick="Code('code14')">Show code</button>
+<pre id="code14" style="display:none;">
+    <xmp>
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    char s1[50], s2[50], temp[100];
+    int i, j, found = 0;
+
+    cout<<"Enter first string: ";
+    cin>>s1;
+
+    cout<<"Enter second string: ";
+    cin>>s2;
+
+    // copy s1
+    for(i=0; s1[i]!='\0'; i++)
+    {
+        temp[i] = s1[i];
+    }
+
+    // add s1 again
+    for(j=0; s1[j]!='\0'; j++)
+    {
+        temp[i+j] = s1[j];
+    }
+
+    temp[i+j] = '\0';
+
+    // check s2 inside temp
+    for(i=0; temp[i]!='\0'; i++)
+    {
+        for(j=0; s2[j]!='\0'; j++)
+        {
+            if(temp[i+j] != s2[j])
+                break;
+        }
+
+        if(s2[j]=='\0')
+        {
+            found = 1;
+            break;
+        }
+    }
+
+    if(found==1)
+        cout<<"Rotation";
+    else
+        cout<<"Not Rotation";
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter first string: abcde
+Enter second string: eabcd
+Rotation
+</pre>
+</ol>   
+</div>
+
+
+<!--15 question of Strings -->
+<div class="ques">
+    <ol start="15">
+<li ><h3>Program to divide a string in 'N' equal parts?</h3></li>
+
+<button onclick="Code('code15')">Show code</button>
+<pre id="code15" style="display:none;">
+    <xmp>
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[50];
+    int n, i, j, len=0;
+
+    cout<<"Enter string: ";
+    cin>>str;
+
+    cout<<"Enter parts: ";
+    cin>>n;
+
+    // find length
+    for(i=0; str[i]!='\0'; i++)
+        len++;
+
+    if(len % n != 0)
+    {
+        cout<<"Not possible";
+        return 0;
+    }
+
+    int size = len / n;
+
+    // print parts
+    for(i=0; i<len; i=i+size)
+    {
+        for(j=0; j<size; j++)
+            cout<<str[i+j];
+
+        cout<<endl;
+    }
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: abcdef
+Enter parts: 3
+ab
+cd
+ef
+</pre>
+</ol>   
+</div>
+
+<!--16 question of Strings -->
+<div class="ques">
+
+
+<ol start="16">
+    <li><h3>Program to find all subsets of a string?</h3></li>
+<button onclick="Code('code16')">Show code</button>
+<pre id="code16" style="display:none;">
+    <xmp>
+#include <iostream>
+#include <string>
+#include <cmath>
+using namespace std;
+
+int main() {
+    string str;
+    cout << "Enter a string: ";
+    cin >> str;
+
+    int n = str.length();
+    int total = pow(2, n);
+
+    cout << "All subsets are:\n";
+
+    for (int i = 0; i < total; i++) {
+        string subset = "";
+
+        for (int j = 0; j < n; j++) {
+            // Check if jth bit is set
+            if (i & (1 << j)) {
+                subset += str[j];
+            }
+        }
+
+        cout << subset << endl;
+    }
+
+    return 0;
+}
+</xmp>
+</pre>
+</ol>
+</div>
+
+<!--17 question of Strings -->
+<div class="ques">
+
+
+<ol start="17">
+    <li><h3>Program to find all the permutations of a string?</h3></li>
+<button onclick="Code('code17')">Show code</button>
+<pre id="code17" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+void swap(char &a, char &b)
+{
+    char temp = a;
+    a = b;
+    b = temp;
+}
+
+void permute(char str[], int l, int r)
+{
+    int i;
+
+    if(l == r)
+    {
+        cout<<str<<endl;
+        return;
+    }
+
+    for(i = l; i <= r; i++)
+    {
+        swap(str[l], str[i]);
+        permute(str, l+1, r);
+        swap(str[l], str[i]);   // back
+    }
+}
+
+int main()
+{
+    char str[10];
+
+    cout<<"Enter string: ";
+    cin>>str;
+
+    int len = 0;
+    while(str[len] != '\0')
+        len++;
+
+    permute(str, 0, len-1);
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: abc
+abc
+acb
+bac
+bca
+cba
+cab
+</pre>
+</ol>
+</div>
+
+
+<!--18 question of Strings -->
+<div class="ques">
+
+
+<ol start="18">
+    <li><h3>program to find maximum and minimum occurring character in a string ?</h3></li>
+<button onclick="Code('code18')">Show code</button>
+<pre id="code18" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[50];
+    int i, j, count, max=0, min=100;
+    char maxc, minc;
+
+    cout<<"Enter string: ";
+    cin>>str;
+
+    for(i=0; str[i]!='\0'; i++)
+    {
+        count = 0;
+
+        for(j=0; str[j]!='\0'; j++)
+        {
+            if(str[i] == str[j])
+                count++;
+        }
+
+        if(count > max)
+        {
+            max = count;
+            maxc = str[i];
+        }
+
+        if(count < min)
+        {
+            min = count;
+            minc = str[i];
+        }
+    }
+
+    cout<<"Max char: "<<maxc<<endl;
+    cout<<"Min char: "<<minc;
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: hello
+Max char: l
+Min char: h
+</pre>
+</ol>
+</div>
+
+<!--19 question of Strings -->
+<div class="ques">
+
+
+<ol start="19">
+    <li><h3>Program to find Reverse of the string?</h3></li>
+<button onclick="Code('code19')">Show code</button>
+<pre id="code19" style="display:none;">
+<xmp>
+#include<iostream>
+#include<cstring>
+
+using namespace std;
+
+int main()
+{
+   
+    char arr[50],str[50];
+    int i,l,j=0;
+    cout<<"Enter a string : ";
+    cin.getline(arr,50);
+    
+    l=strlen(arr);
+    for(i=l-1 ; i>=0 ; i-- )
+    {
+        str[j]=arr[i];
+        j++;
+    }
+    str[j] = '\0'; 
+    cout<<str;
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: hello
+olleh
+</pre>
+</ol>
+</div>
+
+
+<!--20 question of Strings -->
+<div class="ques">
+
+
+<ol start="20">
+    <li><h3>Program to find the duplicate characters in a string?</h3></li>
+<button onclick="Code('code20')">Show code</button>
+<pre id="code20" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[50];
+    int i, j;
+
+    cout<<"Enter string: ";
+    cin>>str;
+
+    cout<<"Duplicate characters: ";
+
+    for(i=0; str[i]!='\0'; i++)
+    {
+        for(j=i+1; str[j]!='\0'; j++)
+        {
+            if(str[i] == str[j])
+            {
+                cout<<str[i]<<" ";
+                break;   // print once
+            }
+        }
+    }
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: hello
+Duplicate characters: l 
+</pre>
+</ol>
+</div>
+
+
+<!--21 question of Strings -->
+<div class="ques">
+
+
+<ol start="21">
+    <li><h3>Program to find the duplicate words in a string?</h3></li>
+<button onclick="Code('code21')">Show code</button>
+<pre id="code21" style="display:none;">
+<xmp>
+#include <iostream>
+using namespace std;
+
+int main() {
+    char str[100];
+   
+    cout << "Enter a string: ";
+    cin.getline(str, 100);
+     
+    for(int i = 0; str[i] != '\0'; i++){
+        bool flag=false;
+        for(int j=0;j<i;j++){
+            if(str[i]==str[j]){ flag=true;
+            break;}
+    }
+    if(flag){
+        cout<<str[i]<<" is duplicate\n";
+    }
+    }
+    return 0;
+}
+</xmp>
+</pre>
+</ol>
+</div>
+
+
+<!--22 question of Strings -->
+<div class="ques">
+
+
+<ol start="22">
+    <li><h3>Program to find the frequency of characters?</h3></li>
+<button onclick="Code('code22')">Show code</button>
+<pre id="code22" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[50];
+    int i, j, count;
+
+    cout<<"Enter string: ";
+    cin>>str;
+
+    for(i=0; str[i]!='\0'; i++)
+    {
+        count = 0;
+
+        for(j=0; str[j]!='\0'; j++)
+        {
+            if(str[i] == str[j])
+                count++;
+        }
+
+        cout<<str[i]<<" = "<<count<<endl;
+    }
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: hello
+h = 1
+e = 1
+l = 2
+l = 2
+o = 1
+</pre>
+</ol>
+</div>
+
+
+<!--23 question of Strings -->
+<div class="ques">
+
+
+<ol start="23">
+    <li><h3>Program to find the largest and smallest word in a string?</h3></li>
+<button onclick="Code('code23')">Show code</button>
+<pre id="code23" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[100];
+    int i=0, len=0;
+    int max=0, min=100;
+
+    cout<<"Enter string: ";
+    cin.getline(str,100);
+
+    // find max and min length
+    while(str[i]!='\0')
+    {
+        if(str[i]==' ')
+        {
+            if(len > max) max = len;
+            if(len < min) min = len;
+            len = 0;
+        }
+        else
+        {
+            len++;
+        }
+        i++;
+    }
+
+    if(len > max) max = len;
+    if(len < min) min = len;
+
+    // print largest word
+    cout<<"Largest word: ";
+    i=0; len=0;
+    while(str[i]!='\0')
+    {
+        if(str[i]==' ')
+        {
+            if(len == max)
+            {
+                for(int j=i-len; j<i; j++)
+                    cout<<str[j];
+                break;
+            }
+            len=0;
+        }
+        else len++;
+
+        i++;
+    }
+
+    // print smallest word
+    cout<<endl<<"Smallest word: ";
+    i=0; len=0;
+    while(str[i]!='\0')
+    {
+        if(str[i]==' ')
+        {
+            if(len == min)
+            {
+                for(int j=i-len; j<i; j++)
+                    cout<<str[j];
+                break;
+            }
+            len=0;
+        }
+        else len++;
+
+        i++;
+    }
+
+    return 0;
+}
+
+</xmp>
+<hr>
+<h2>
+OUTPUT:
+</h2>
+Enter string: I am learning cpp
+Largest word: learning
+Smallest word: I
+</pre>
+</ol>
+</div>
+
+
+<!--24 question of Strings -->
+<div class="ques">
+
+
+<ol start="24">
+    <li><h3>Program to find the longest repeating sequence in a string?</h3></li>
+<button onclick="Code('code24')">Show code</button>
+<pre id="code24" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[50];
+    int i, j, count, max = 0;
+    char maxc;
+
+    cout<<"Enter string: ";
+    cin>>str;
+
+    for(i=0; str[i]!='\0'; i++)
+    {
+        count = 0;
+
+        for(j=0; str[j]!='\0'; j++)
+        {
+            if(str[i] == str[j])
+                count++;
+        }
+
+        if(count > max)
+        {
+            max = count;
+            maxc = str[i];
+        }
+    }
+
+    cout<<"Longest repeating character: "<<maxc;
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: hello
+Longest repeating character: l
+</pre>
+</ol>
+</div>
+
+
+<!--25 question of Strings -->
+<div class="ques">
+
+
+<ol start="25">
+    <li><h3>Program to find the most repeated word in a text file?</h3></li>
+<button onclick="Code('code25')">Show code</button>
+<pre id="code25" style="display:none;">
+<xmp>
+#include <iostream>
+#include <fstream>
+#include <map>
+using namespace std;
+
+int main() {
+    ifstream file("data.txt");  
+    string word;
+
+    map<string, int> freq;  
+
+    while (file >> word) 
+    {
+        freq[word]++;
+    }
+
+    file.close();
+
+    string maxWord;
+    int maxCount = 0;
+
+    for (auto it : freq) {
+        if (it.second > maxCount) {
+            maxCount = it.second;
+            maxWord = it.first;
+        }
+    }
+
+    cout << "Most repeated word: " << maxWord << endl;
+    cout << "Frequency: " << maxCount << endl;
+
+    return 0;
+}
+</xmp>
+</pre>
+</ol>
+</div>
+
+
+
+<!--26 question of Strings -->
+<div class="ques">
+
+
+<ol start="26">
+    <li><h3>Program to find the number of the words in the given text file?</h3></li>
+<button onclick="Code('code26')">Show code</button>
+<pre id="code26" style="display:none;">
+<xmp>
+#include <iostream>
+#include <fstream>
+using namespace std;
+
+int main() {
+    ifstream file("data.txt"); 
+    string word;
+    int count = 0;
+
+    while (file >> word) {
+        count++;
+    }
+
+    file.close();
+
+    cout << "Total number of words: " << count << endl;
+
+    return 0;
+}
+</xmp>
+</pre>
+</ol>
+</div>
+
+
+
+<!--27 question of Strings -->
+<div class="ques">
+
+
+<ol start="27">
+    <li><h3>Program to Get a Character From the Given String</h3></li>
+<button onclick="Code('code27')">Show code</button>
+<pre id="code27" style="display:none;">
+<xmp>
+ #include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[50];
+    int i;
+
+    cout<<"Enter string: ";
+    cin>>str;
+
+    cout<<"Characters are: ";
+
+    for(i=0; str[i]!='\0'; i++)
+    {
+        cout<<str[i]<<"  ";
+    }
+
+    return 0;
+}
+
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: hello
+Characters are: h  e  l  l  o 
+</pre>
+</ol>
+</div>
+
+
+<!--28 question of Strings -->
+<div class="ques">
+
+
+<ol start="28">
+    <li><h3>Program to separate the Individual Characters from a String</h3></li>
+<button onclick="Code('code28')">Show code</button>
+<pre id="code28" style="display:none;">
+<xmp>
+ #include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[100];
+    int i;
+
+    cout<<"Enter string: ";
+    cin.getline(str,100);
+
+    for(i=0; str[i]!='\0'; i++)
+    {
+        cout<<str[i]<<endl;
+    }
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: hello
+h
+e
+l
+l
+o
+</pre>
+</ol>
+</div>
+
+<!--29 question of Strings -->
+<div class="ques">
+
+
+<ol start="29">
+    <li><h3>Program to Splitting into a number of sub-strings</h3></li>
+<button onclick="Code('code29')">Show code</button>
+<pre id="code29" style="display:none;">
+<xmp>
+ #include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[100];
+    int n, len=0, i, count=0;
+
+    cout<<"Enter string: ";
+    cin.getline(str,100);
+
+    cout<<"Enter number of parts: ";
+    cin>>n;
+
+    // find length
+    for(i=0; str[i]!='\0'; i++)
+        len++;
+
+    if(len % n != 0)
+    {
+        cout<<"Not possible";
+        return 0;
+    }
+
+    int size = len / n;
+
+    cout<<"Substrings:"<<endl;
+
+    for(i=0; str[i]!='\0'; i++)
+    {
+        cout<<str[i];
+        count++;
+
+        if(count == size)
+        {
+            cout<<endl;
+            count = 0;
+        }
+    }
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: abcdef
+Enter number of parts: 3
+Substrings:
+ab
+cd
+ef
+</pre>
+</ol>
+</div>
+
+
+<!--30 question of Strings -->
+<div class="ques">
+
+
+<ol start="30">
+    <li><h3>Program to swap two string variables without using third or temp variable.</h3></li>
+<button onclick="Code('code30')">Show code</button>
+<pre id="code30" style="display:none;">
+<xmp>
+#include<iostream>
+#include<cstring>
+using namespace std;
+
+int main()
+{
+    char a[100], b[100], temp[100];
+
+    cout<<"Enter first string: ";
+    cin>>a;
+
+    cout<<"Enter second string: ";
+    cin>>b;
+
+    strcpy(temp, a);
+    strcpy(a, b);
+    strcpy(b, temp);
+
+    cout<<"After swap:"<<endl;
+    cout<<"a = "<<a<<endl;
+    cout<<"b = "<<b;
+    
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+After swap:
+a = bye
+b = hey
+</pre>
+</ol>
+</div>
+
+<!--31 question of Strings -->
+<div class="ques">
+
+
+<ol start="31">
+    <li><h3>Read two String user input and check if first contains second?</h3></li>
+<button onclick="Code('code31')">Show code</button>
+<pre id="code31" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    char a[100], b[50];
+    int i, j, count;
+
+    cout<<"Enter first string: ";
+    cin>>a;
+
+    cout<<"Enter second string: ";
+    cin>>b;
+
+    for(i=0; a[i]!='\0'; i++)
+    {
+        count = 0;
+
+        for(j=0; b[j]!='\0'; j++)
+        {
+            if(a[i+j] == b[j])
+                count++;
+        }
+
+        if(count > 0 && count == j)
+        {
+            cout<<"Yes, it contains";
+            return 0;
+        }
+    }
+
+    cout<<"No, it does not contain";
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter first string: helllo
+Enter second string: lo
+Yes, it contains
+</pre>
+</ol>
+</div>
+
+<!--32 question of Strings -->
+<div class="ques">
+
+
+<ol start="32">
+    <li><h3>Reverse String Word by Word?</h3></li>
+<button onclick="Code('code32')">Show code</button>
+<pre id="code32" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[50], word[10][10];
+    int i=0, j=0, w=0;
+
+    cout<<"Enter string: ";
+    cin.getline(str,50);
+
+    // store words
+    while(str[i] != '\0')
+    {
+        if(str[i] != ' ')
+        {
+            word[w][j] = str[i];
+            j++;
+        }
+        else
+        {
+            word[w][j] = '\0';
+            w++;
+            j = 0;
+        }
+        i++;
+    }
+
+    word[w][j] = '\0';  // last word
+
+    // print reverse
+    for(i=w; i>=0; i--)
+    {
+        cout<<word[i]<<" ";
+    }
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: hello bye Neha
+Neha bye hello
+</pre>
+</ol>
+</div>
+
+<!--33 question of Strings -->
+<div class="ques">
+
+
+<ol start="33">
+    <li><h3>Write a program to check if two Strings are created with same characters??</h3></li>
+<button onclick="Code('code33')">Show code</button>
+<pre id="code33" style="display:none;">
+<xmp>
+#include<iostream>
+#include<cstring>
+using namespace std;
+
+int main()
+{
+    char a[50], b[50];
+    int i, j, found;
+
+    cout<<"Enter first string: ";
+    cin>>a;
+
+    cout<<"Enter second string: ";
+    cin>>b;
+
+    if(strlen(a) != strlen(b))
+    {
+        cout<<"Not same characters";
+        return 0;
+    }
+
+    for(i=0; a[i]!='\0'; i++)
+    {
+        found = 0;
+
+        for(j=0; b[j]!='\0'; j++)
+        {
+            if(a[i] == b[j])
+            {
+                found = 1;
+                break;
+            }
+        }
+
+        if(found == 0)
+        {
+            cout<<"Not same characters";
+            return 0;
+        }
+    }
+
+    cout<<"Same characters";
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter first string: hello
+Enter second string: hellr
+Not same characters
+</pre>
+</ol>
+</div>
+
+<!--34 question of Strings -->
+<div class="ques">
+
+
+<ol start="34">
+    <li><h3>Write a program to find out first non repeated character from input String?</h3></li>
+<button onclick="Code('code34')">Show code</button>
+<pre id="code34" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[100];
+    int i, j, count;
+
+    cout<<"Enter string: ";
+    cin>>str;
+
+    for(i=0; str[i]!='\0'; i++)
+    {
+        count = 0;
+
+        for(j=0; str[j]!='\0'; j++)
+        {
+            if(str[i] == str[j])
+                count++;
+        }
+
+        if(count == 1)
+        {
+            cout<<"First non-repeated character: "<<str[i];
+            return 0;
+        }
+    }
+
+    cout<<"No non-repeated character";
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: hello
+First non-repeated character: h
+
+Enter string: aabbcc
+No non-repeated character
+</pre>
+</ol>
+</div>
+
+<!--35 question of Strings -->
+<div class="ques">
+
+
+<ol start="35">
+    <li><h3>Write a C++ method to count all words in a string?</h3></li>
+<button onclick="Code('code35')">Show code</button>
+<pre id="code35" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[100];
+    int i, count = 1;
+
+    cout<<"Enter string: ";
+    cin.getline(str,100);
+
+    for(i=0; str[i]!='\0'; i++)
+    {
+        if(str[i]==' ')
+            count++;
+    }
+
+    cout<<"Total words: "<<count;
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: I am learning cpp
+Total words: 4
+</pre>
+</ol>
+</div>
+
+<!--36 question of Strings -->
+<div class="ques">
+
+
+<ol start="36">
+    <li><h3>Write a C++ method to count all vowels in a string?</h3></li>
+<button onclick="Code('code36')">Show code</button>
+<pre id="code36" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    char str[100];
+    int i, count = 0;
+
+    cout<<"Enter string: ";
+    cin.getline(str,100);
+
+    for(i=0; str[i]!='\0'; i++)
+    {
+        if(str[i]=='a' || str[i]=='e' || str[i]=='i' || 
+           str[i]=='o' || str[i]=='u' ||
+           str[i]=='A' || str[i]=='E' || str[i]=='I' || 
+           str[i]=='O' || str[i]=='U')
+        {
+            count++;
+        }
+    }
+
+    cout<<"Total vowels: "<<count;
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter string: hello
+Total vowels: 2
+</pre>
+</ol>
+</div>
+
+<!--37 question of Strings -->
+<div class="ques">
+
+
+<ol start="37">
+    <li><h3>Write a C++ Program to Sort Names in an Alphabetical Order?</h3></li>
+<button onclick="Code('code37')">Show code</button>
+<pre id="code37" style="display:none;">
+<xmp>
+#include<iostream>
+#include<cstring>
+using namespace std;
+
+int main()
+{
+    char name[5][20];
+    int i, j;
+
+    cout<<"Enter 5 names:\n";
+    for(i=0; i<5; i++)
+        cin>>name[i];
+
+    // sorting
+    for(i=0; i<5; i++)
+    {
+        for(j=i+1; j<5; j++)
+        {
+            if(strcmp(name[i], name[j]) > 0)
+            {
+                char temp[20];
+                strcpy(temp, name[i]);
+                strcpy(name[i], name[j]);
+                strcpy(name[j], temp);
+            }
+        }
+    }
+
+    cout<<"\nSorted names:\n";
+    for(i=0; i<5; i++)
+        cout<<name[i]<<endl;
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter 5 names:
+Ravi
+Aman
+Simran
+Karan
+Neha
+
+Sorted names:
+Aman
+Karan
+Neha
+Ravi
+Simran
+</pre>
+</ol>
+</div>
+
+<!--38 question of Strings -->
+<div class="ques">
+
+
+<ol start="38">
+    <li><h3>Write a C++ method to compute the future investment value at a given interest rate for a specified number of years.</h3></li>
+<button onclick="Code('code38')">Show code</button>
+<pre id="code38" style="display:none;">
+<xmp>
+#include<iostream>
+#include<cmath>
+using namespace std;
+
+double futureValue(double p, double r, int n)
+{
+    return p * pow(1 + r/100, n);
+}
+
+int main()
+{
+    double p, r;
+    int n;
+
+    cout<<"Enter amount: ";
+    cin>>p;
+
+    cout<<"Enter interest rate: ";
+    cin>>r;
+
+    cout<<"Enter years: ";
+    cin>>n;
+
+    cout<<"Future value: "<<futureValue(p, r, n);
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter amount: 1000
+Enter rate: 10
+Enter years: 2
+
+Future value: 1210
+</pre>
+</ol>
+</div>
+
+<!--39 question of Strings -->
+<div class="ques">
+
+
+<ol start="39">
+    <li><h3>Write a C++ method to print characters between two characters (i.e. A to P)?</h3></li>
+<button onclick="Code('code39')">Show code</button>
+<pre id="code39" style="display:none;">
+<xmp>
+#include<iostream>
+#include<cstring>
+using namespace  std;
+void printchar(){
+    for(char c='A'; c<='P'; c++){
+        cout<<c<<"  ";
+    }}
+int main(){
+    printchar();
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+A  B  C  D  E  F  G  H  I  J  K  L  M  N  O  P  
+</pre>
+</ol>
+</div>
+
+<!--40 question of Strings -->
+<div class="ques">
+
+
+<ol start="40">
+    <li><h3>Write a C++ method to check whether a string is a valid password.</h3></li>
+<button onclick="Code('code40')">Show code</button>
+<pre id="code40" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+int checkPassword(char str[])
+{
+    int i=0, len=0, digit=0;
+
+    while(str[i] != '\0')
+    {
+        len++;
+
+        if(str[i] >= '0' && str[i] <= '9')
+            digit = 1;
+
+        i++;
+    }
+
+    if(len >= 6 && digit == 1)
+        return 1;
+    else
+        return 0;
+}
+
+int main()
+{
+    char pass[50];
+
+    cout<<"Enter password: ";
+    cin>>pass;
+
+    if(checkPassword(pass))
+        cout<<"Valid Password";
+    else
+        cout<<"Invalid Password";
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter password: abc123
+Valid Password
+</pre>
+</ol>
+</div>
+
+<!--41 question of Strings -->
+<div class="ques">
+
+
+<ol start="41">
+    <li><h3>Write a C++ method to display the current date and time?</h3></li>
+<button onclick="Code('code41')">Show code</button>
+<pre id="code41" style="display:none;">
+<xmp>
+#include<iostream>
+#include<ctime>
+using namespace std;
+
+void show()
+{
+    time_t t = time(0);
+    tm *x = localtime(&t);
+
+    cout<<"Date: "<<x->tm_mday<<"/"<<x->tm_mon+1<<"/"<<x->tm_year+1900<<endl;
+    cout<<"Time: "<<x->tm_hour<<":"<<x->tm_min<<":"<<x->tm_sec;
+}
+
+int main()
+{
+    show();
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Time: 23:45:30% 
+</pre>
+</ol>
+</div>
+
+<!--42 question of Strings -->
+<div class="ques">
+
+
+<ol start="42">
+    <li><h3>Write a C++ method that accepts three integers and returns true if one is the middle point between the other two integers, otherwise false?</h3></li>
+<button onclick="Code('code42')">Show code</button>
+<pre id="code42" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+bool check(int a, int b, int c)
+{
+    if((a>b && a<c) || (a<c && a>b))
+        return true;
+
+    if((b>a && b<c) || (b<c && b>a))
+        return true;
+
+    if((c>a && c<b) || (c<b && c>a))
+        return true;
+
+    return false;
+}
+
+int main()
+{
+    int a,b,c;
+
+    cout<<"Enter 3 numbers: ";
+    cin>>a>>b>>c;
+
+    if(check(a,b,c))
+        cout<<"True";
+    else
+        cout<<"False";
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+Enter 3 numbers: 2 5 8
+True
+Enter 3 numbers: 5 5 5
+False
+</pre>
+</ol>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+
+</html>
+

@@ -1,0 +1,613 @@
+<!DOCTYPE>
+<html lang="en">
+<head>
+ 
+	<title> Data Conversion </title>
+	<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<header>
+   
+      <marquee direction="left" loop="" behavior=scroll >Unwrap the Magic of Programming
+            with C++ Language – Enchance Your Skills With Programming</marquee>
+    
+
+    <div class="header">
+    <nav>
+        <ul>   
+            <li><strong>Practice Question</strong></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</div>
+
+
+    
+</header>
+
+
+<!--1 question of Data Conversion -->
+<div class="ques">
+
+
+<ol>
+    <li><h3>C++ Program to convert String to int.                                                                 </h3></li>
+<button onclick="Code('code1')">Show code</button>
+<pre id="code1" style="display:none;">
+<xmp>
+#include < iostream >
+using namespace std;
+
+int main() {
+    string str = "4321";
+    int num = 0;
+
+    for (int i = 0; i < str.length(); i++) {
+        num = num * 10 + (str[i] - '0');
+    }
+
+    cout << "Integer value: " << num << endl;
+    return 0;
+}
+    
+
+</xmp> 
+<h2>OUTPUT:</h2>
+Integer value: 4321
+</pre>
+</ol>
+</div>
+
+
+<!--2 question of Data Conversion -->
+<div class="ques">
+    <ol start="2">
+
+    <li><h3> C++ Program to convert int to String.</h3><br></li>
+<button onclick="Code('code2')">Show code</button>
+<pre id="code2" style="display:none;">
+    <xmp>
+#include < iostream >
+using namespace std;
+
+int main() {
+    int num = 4321;
+    string str = "";
+
+    while (num > 0) {
+        int digit = num % 10;
+        str = char(digit + '0') + str; // add digit at beginning
+        num = num / 10;
+    }
+
+    cout << "String value: " << str << endl;
+    return 0;
+}
+</xmp>
+<h2>OUTPUT:-</h2>
+String value: 4321
+</pre>
+</div>
+
+<!--3 question of Data Conversion -->
+<div class="ques">
+    <ol start="3">
+<li ><h3>C++ Program to convert String to long.</h3></li>
+
+<button onclick="Code('code3')">Show code</button>
+<pre id="code3" style="display:none;">
+    <xmp>
+#include < iostream >
+using namespace std;
+
+int main() {
+    string str = "123456789";
+    long num = 0;
+
+    for (int i = 0; i < str.length(); i++) {
+        num = num * 10 + (str[i] - '0');
+    }
+
+    cout << "Long value: " << num << endl;
+    return 0;
+}
+</xmp>
+<h2>OUTPUT:</h2>
+Long value: 123456789
+</pre>
+</ol>   
+</div>
+
+
+<!--4 question of Data Conversion -->
+<div class="ques">
+    <ol start="4">
+<li ><h3>C++ Program to convert long to String.</h3></li>
+
+<button onclick="Code('code4')">Show code</button>
+<pre id="code4" style="display:none;">
+    <xmp>
+#include < iostream >
+using namespace std;
+
+int main() {
+    long num = 123456789;
+    string str = "";
+
+    while (num > 0) {
+        int digit = num % 10;
+        str = char(digit + '0') + str; // add digit at beginning
+        num = num / 10;
+    }
+
+    cout << "String value: " << str << endl;
+
+    return 0;
+}
+</xmp>
+<h2>OUTPUT:</h2>
+String value: 123456789
+</pre>
+</ol>   
+</div>
+
+<!--5 question of Data Conversion -->
+<div class="ques">
+
+
+<ol start="5">
+    <li><h3>C++ Program to convert String to float.</h3></li>
+<button onclick="Code('code5')">Show code</button>
+<pre id="code5" style="display:none;">
+    <xmp>
+#include < iostream >
+using namespace std;
+
+int main() {
+    string str = "123.45";
+    float num = 0.0;
+    float decimalPlace = 1.0;
+    bool isDecimal = false;
+
+    for (int i = 0; i < str.length(); i++) {
+        if (str[i] == '.') {
+            isDecimal = true;
+            continue;
+        }
+
+        if (!isDecimal) {
+            num = num * 10 + (str[i] - '0');
+        } else {
+            decimalPlace /= 10;
+            num += (str[i] - '0') * decimalPlace;
+        }
+    }
+
+    cout << "Float value: " << num << endl;
+    return 0;
+}
+</xmp>
+<h2>OUTPUT:</h2>
+Float value: 123.45
+</pre>
+</ol>
+</div>
+
+<!--6 question of Data Conversion -->
+<div class="ques">
+
+
+<ol start="6">
+    <li><h3>C++ Program to convert float to String.</h3></li>
+<button onclick="Code('code6')">Show code</button>
+<pre id="code6" style="display:none;">
+<xmp>
+#include < iostream >
+#include < string >
+using namespace std;
+
+int main() {
+    float num = 12.34;
+    string str = to_string(num);
+
+    cout << "String value: " << str << endl;
+    return 0;
+}
+</xmp>
+<h2>OUTPUT:</h2>
+String value: 12.34
+</pre>
+</ol>
+</div>
+
+
+<!--7 question of Data Conversion -->
+<div class="ques">
+<ol start="7">
+    <li><h3>C++ Program to convert String to double.</h3></li>
+<button onclick="Code('code7')">Show code</button>
+<pre id="code7" style="display:none;">
+<xmp>
+#include < iostream >
+using namespace std;
+
+int main() {
+    string str = "123.45";
+    double num = 0.0;
+    double fraction = 0.0;
+    double divisor = 1.0;
+    bool isFraction = false;
+
+    for (int i = 0; i < str.length(); i++) {
+        if (str[i] == '.') {
+            isFraction = true;
+            continue;
+        }
+
+        if (!isFraction) {
+            num = num * 10 + (str[i] - '0');
+        } else {
+            fraction = fraction * 10 + (str[i] - '0');
+            divisor *= 10;
+        }
+    }
+
+    num = num + (fraction / divisor);
+
+    cout << "Double value: " << num << endl;
+    return 0;
+}
+</xmp>
+<h2>OUTPUT:</h2>
+Double value:123.45
+</pre>
+</ol>
+</div>
+
+<!--8 question of Data Conversion -->
+<div class="ques">
+
+
+<ol start="8">
+    <li><h3>C++ Program to convert double to String.</h3></li>
+<button onclick="Code('code8')">Show code</button>
+<pre id="code8" style="display:none;">
+<xmp>
+#include < iostream >
+#include < string >
+using namespace std;
+
+int main() {
+    double num = 123.456;
+
+    string str = to_string(num);
+
+    cout << "String value: " << str << endl;
+    return 0;
+}
+
+</xmp>
+<h2>OUTPUT:-</h2>
+String value: 123.45
+</pre>
+</ol>
+</div>
+
+
+<!--9 question of Data Conversion -->
+<div class="ques">
+
+
+<ol start="9">
+    <li><h3>C++ Program to convert char to int.</h3></li>
+<button onclick="Code('code9')">Show code</button>
+<pre id="code9" style="display:none;">
+<xmp>
+#include < iostream >
+using namespace std;
+
+int main() {
+    char ch;
+
+    cout << "Enter a character: ";
+    cin >> ch;
+
+  
+    if (ch >= '0' && ch <= '9') {
+        int num = ch - '0';
+        cout << "Integer value (digit): " << num << endl;
+    } else {
+        cout << "Not a digit character, cannot convert to number." << endl;
+    }
+
+  
+    int ascii = (int)ch;
+    cout << "ASCII value: " << ascii << endl;
+
+    return 0;
+}
+</xmp>
+<h2>OUTPUT: </h2>
+Enter a character: 7
+Integer value (digit): 7
+ASCII value: 55
+</pre>
+</ol>
+</div>
+
+
+<!--10 question of Data Conversion-->
+<div class="ques">
+
+
+<ol start="10">
+    <li><h3>C++ Program to convert int to char.</h3></li>
+<button onclick="Code('code10')">Show code</button>
+<pre id="code10" style="display:none;">
+<xmp>
+#include < iostream >
+using namespace std;
+
+int main() {
+    int num = 65;   
+    char ch = (char)num;
+
+    cout << "Character value: " << ch << endl;
+    return 0;
+}
+
+   
+</xmp>
+<h2>OUTPUT: </h2>
+character value: A
+</pre>
+</ol>
+</div>
+
+
+<!--11 question of Data Conversion -->
+<div class="ques">
+
+
+<ol start="11">
+    <li><h3>C++ Program to convert Binary to Decimal.</h3></li>
+<button onclick="Code('code11')">Show code</button>
+<pre id="code11" style="display:none;">
+<xmp>
+#include < iostream >
+#include < cmath >
+using namespace std;
+
+int main() {
+    int binary, decimal = 0, i = 0, remainder;
+
+    cout << "Enter a binary number: ";
+    cin >> binary;
+
+    while (binary != 0) {
+        remainder = binary % 10;
+        decimal += remainder * pow(2, i);
+        binary /= 10;
+        i++;
+    }
+
+    cout << "Decimal value: " << decimal << endl;
+    return 0;
+}
+</xmp>
+<h2>OUTPUT: </h2>
+Enter a binary number: 1011
+Decimal value: 11
+</pre>
+</ol>
+</div>
+
+
+<!--12 question of Data Conversion  -->
+<div class="ques">
+
+
+<ol start="12">
+    <li><h3>C++ Program to convert Decimal to Binary.</h3></li>
+<button onclick="Code('code12')">Show code</button>
+<pre id="code12" style="display:none;">
+<xmp>
+#include < iostream >
+using namespace std;
+
+int main() {
+    int num, binary = 0, place = 1, remainder;
+
+    cout << "Enter a decimal number: ";
+    cin >> num;
+
+    while (num > 0) {
+        remainder = num % 2;
+        binary += remainder * place;
+        place *= 10;
+        num /= 2;
+    }
+
+    cout << "Binary value: " << binary << endl;
+    return 0;
+}
+</xmp>
+<h2>OUTPUT: </h2>
+Enter a decimal number: 10
+Binary value: 1010
+</pre>
+</ol>
+</div>
+
+
+<!--13 question of File handling -->
+<div class="ques">
+
+
+<ol start="13">
+    <li><h3>C++ Program to convert Hex to Decimal.</h3></li>
+<button onclick="Code('code13')">Show code</button>
+<pre id="code13" style="display:none;">
+<xmp>
+#include < iostream>
+#include < cmath >
+using namespace std;
+
+int main() {
+    string hex;
+    int decimal = 0, length;
+
+    cout << "Enter a hexadecimal number: ";
+    cin >> hex;
+
+    length = hex.length();
+
+    for (int i = 0; i < length; i++) {
+        char ch = hex[i];
+        int value;
+
+        if (ch >= '0' && ch <= '9')
+            value = ch - '0';
+        else if (ch >= 'A' && ch <= 'F')
+            value = ch - 'A' + 10;
+        else if (ch >= 'a' && ch <= 'f')
+            value = ch - 'a' + 10;
+
+        decimal += value * pow(16, length - i - 1);
+    }
+
+    cout << "Decimal value: " << decimal << endl;
+
+    return 0;
+}
+</xmp>
+<h2>OUTPUT: </h2>
+Enter a hexadecimal number: 1A
+Decimal value: 26
+</pre>
+</ol>
+</div>
+
+
+<!--14 question of File handling -->
+<div class="ques">
+
+
+<ol start="14">
+    <li><h3>C++ Program to convert Decimal to Hex.</h3></li>
+<button onclick="Code('code14')">Show code</button>
+<pre id="code14" style="display:none;">
+<xmp>
+#include < iostream >
+using namespace std;
+
+int main() {
+    int decimal, remainder;
+    string hex = "";
+
+    cout << "Enter a decimal number: ";
+    cin >> decimal;
+
+    while (decimal > 0) {
+        remainder = decimal % 16;
+
+        if (remainder < 10)
+            hex = char(remainder + '0') + hex;
+        else
+            hex = char(remainder - 10 + 'A') + hex;
+
+        decimal = decimal / 16;
+    }
+
+    cout << "Hexadecimal value: " << hex << endl;
+
+    return 0;
+}
+</xmp>
+<h2>OUTPUT: </h2>
+Enter a decimal number: 26
+Hexadecimal value: 1A
+</pre>
+</ol>
+</div>
+
+
+<!--15 question of File handling -->
+<div class="ques">
+
+
+<ol start="15">
+    <li><h3>C++ Program to convert Octal to Decimal.</h3></li>
+<button onclick="Code('code15')">Show code</button>
+<pre id="code15" style="display:none;">
+<xmp>
+#include < iostream >
+#include < cmath >
+using namespace std;
+
+int main() {
+    int octal, decimal = 0, i = 0, remainder;
+
+    cout << "Enter an octal number: ";
+    cin >> octal;
+
+    while (octal != 0) {
+        remainder = octal % 10;                 
+        decimal += remainder * pow(8, i);       
+        octal /= 10;                            
+        i++;
+    }
+
+    cout << "Decimal value: " << decimal << endl;
+
+    return 0;
+} 
+</xmp>
+<h2>OUTPUT: </h2>
+Enter an octal number: 17
+Decimal value: 15
+</pre>
+</ol>
+</div>
+
+
+
+<!--16 question of File handling -->
+<div class="ques">
+
+
+<ol start="16">
+    <li><h3>C++ Program to convert Decimal to Octal.</h3></li>
+<button onclick="Code('code16')">Show code</button>
+<pre id="code16" style="display:none;">
+<xmp>
+#include < iostream >
+using namespace std;
+
+int main() {
+    int decimal;
+
+    cout << "Enter a decimal number: ";
+    cin >> decimal;
+
+    cout << "Octal value: " << oct << decimal << endl;
+
+    return 0;
+}
+
+</xmp>
+<h2>0UTPUT: </h2>
+Enter a decimal number: 100
+Octal value: 144
+</pre>
+</ol>
+</div>
+<script src="script.js"></script>
+</body>
+
+</html>
+

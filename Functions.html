@@ -1,0 +1,377 @@
+<!DOCTYPE>
+<html lang="en">
+<head>
+ 
+	<title> functions </title>
+	<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<header>
+   
+      <marquee direction="left" loop="" behavior=scroll >Unwrap the Magic of Programming
+            with C++ Language – Enchance Your Skills With Programming</marquee>
+    
+
+    div class="header">
+    <nav>
+        <ul>   
+            <li><strong>Practice Question</strong></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</div>
+
+</header>
+
+
+
+
+<!--1 question of functions -->
+<div class="ques">
+
+
+<ol>
+    <li><h3>Write a C++ method to find the smallest number among three numbers.</h3></li>
+<button onclick="Code('code1')">Show code</button>
+<pre id="code1" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+void small(int s,int a,int b){
+    if(a < b){
+        if(a < s){
+            cout<<"smallest no is: "<<a<<endl;
+        }
+        else{
+            cout<<"smallest no is: "<<s<<endl;
+        }
+    }
+    else if(b < a){
+        if(b < s){
+            cout<<"smallest no is: "<<b<<endl;
+        }
+        else{
+            cout<<"smallest no is: "<<s<<endl;
+        }
+    }
+    else{ // when a == b
+        if(a < s){
+            cout<<"smallest no is: "<<a<<endl;
+        }
+        else{
+            cout<<"smallest no is: "<<s<<endl;
+        }
+    }
+}
+
+int main(){
+    int x,y,z;
+    cout<<"enter first number: ";
+    cin>>x;
+    cout<<"enter second number: ";
+    cin>>y;
+    cout<<"enter third number: ";
+    cin>>z;
+
+    small(x,y,z);
+
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter first number: 5
+enter second number: 3
+enter third number: 7
+
+smallest no is: 3
+</pre>
+</ol>
+</div>
+
+<!--2 question of functions -->
+<div class="ques">
+    <ol start="2">
+
+    <li><h3>Write a C++ method to compute the average of three numbers.</h3><br></li>
+<button onclick="Code('code2')">Show code</button>
+<pre id="code2" style="display:none;">
+    <xmp>
+#include<iostream>
+using namespace std;
+
+void avg(int c,int a,int b){
+    float average = (a + b + c) / 3.0;  // important change
+    cout<<"average is: "<<average;
+}
+
+int main(){
+    int x,y,z;
+    cout<<"enter first number: ";
+    cin>>x;
+    cout<<"enter second number: ";
+    cin>>y;
+    cout<<"enter third number: ";
+    cin>>z;
+
+    avg(x,y,z);
+
+    return 0;
+}
+</xmp> 
+<hr>
+<h2>OUTPUT: </h2>
+enter first number: 3
+enter second number: 6
+enter third number: 9
+
+average is: 6
+
+</pre>
+</div>
+
+<!--3 question of functions -->
+<div class="ques">
+    <ol start="3">
+<li ><h3>Write a C++ method to display the middle character of a string.</h3></li>
+
+<button onclick="Code('code3')">Show code</button>
+<pre id="code3" style="display:none;">
+    <xmp>
+#include<iostream>
+#include<cstring>
+using namespace std;
+void avg(char a[]){
+    int l,m;
+    l=strlen(a);
+    m=l/2;
+    cout<<"middle character of the string is: "<<a[m];
+}
+int main(){
+char x[20];
+cout<<"enter the string ";
+cin>>x;
+avg(x);
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+enter the string hello
+
+middle character of the string is: l
+
+</pre>
+</ol>   
+</div>
+
+
+<!--4 question of functions -->
+<div class="ques">
+    <ol start="4">
+<li ><h3>Program to perform Deep Copy for String?</h3></li>
+
+<button onclick="Code('code4')">Show code</button>
+<pre id="code4" style="display:none;">
+    <xmp>
+#include<iostream>
+using namespace std;
+void prime(){
+    for(int i=2;i<100;i++){
+int count=0;
+for(int j=1;j<=i;j++){
+    if(i%j==0)
+        count++;
+}
+int count2=0;
+for(int j=1;j<=i+2;j++){
+    if((i+2)%j==0)
+        count2++;
+}
+if(count==2&&count2==2){
+    cout<<i<<" "<<i+2<<endl;
+}
+}
+}
+int main(){
+    cout<<"twin prime numbers less than 100 are : "<<endl;
+    prime();
+return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+twin prime numbers less than 100 are :
+3 5
+5 7
+11 13
+17 19
+29 31
+41 43
+59 61
+71 73
+
+
+</pre>
+</ol>   
+</div>
+
+<!--5 question of functions -->
+<div class="ques">
+
+
+<ol start="5">
+    <li><h3>Write a C++ method to count the number of digits in an integer with the value 2. The integer may be assumed to be non-negative.?</h3></li>
+<button onclick="Code('code5')">Show code</button>
+<pre id="code5" style="display:none;">
+    <xmp>
+#include<iostream>
+#include<cstring>
+using namespace std;
+int integer(char num[]){
+ int l,count=0;
+ l=strlen(num);
+ for(int i=0;i<l;i++){
+    if(num[i]=='2'){
+        count++;
+    }
+ }
+ return count;
+    
+}
+
+int main(){
+char ch[10];
+cout<<"enter a non-negative integer: ";
+cin>>ch;
+cout<<"the number of digits in an integer with the value 2 is: "<<integer(ch);
+    return 0;
+}
+
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+enter a non-negative integer: 12342
+
+the number of digits in an integer with the value 2 is: 2
+
+</pre>
+</ol>
+</div>
+
+<!--6 question of functions-->
+<div class="ques">
+
+
+<ol start="6">
+    <li><h3>Write a C++ method that accepts three integers and checks whether they are consecutive or not. Returns true or false.
+</h3></li>
+<button onclick="Code('code6')">Show code</button>
+<pre id="code6" style="display:none;">
+<xmp>
+#include<iostream>
+using namespace std;
+
+void con(int a,int b,int c){
+    int max = a;
+    if(b > max) max = b;
+    if(c > max) max = c;
+
+    int min = a;
+    if(b < min) min = b;
+    if(c < min) min = c;
+
+    if(max - min == 2){
+        cout<<"true";
+    }
+    else{
+        cout<<"false";
+    }
+}
+
+int main(){
+    int x,y,z;
+    cout<<"enter 1st number: ";
+    cin>>x;
+    cout<<"enter 2nd number: ";
+    cin>>y;
+    cout<<"enter 3rd number: ";
+    cin>>z;
+
+    con(x,y,z);
+
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+enter 1st number: 1
+enter 2nd number: 2
+enter 3rd number: 3
+
+true
+
+</pre>
+</ol>
+</div>
+
+
+<!--7 question of functions -->
+<div class="ques">
+
+
+<ol start="7">
+    <li><h3>Write a C++ method that checks whether all the characters in a given string are vowels (a,e,i,o,u) or not. Return true if each character in the string is a vowel, otherwise return false.?</h3></li>
+<button onclick="Code('code7')">Show code</button>
+<pre id="code7" style="display:none;">
+<xmp>
+#include<iostream>
+#include<cstring>
+using namespace std;
+
+void vowel(char ch[]){
+    int l = strlen(ch);
+    int found = 0;
+
+    for(int i=0; i<l; i++){
+        if(ch[i]=='a'||ch[i]=='e'||ch[i]=='i'||ch[i]=='o'||ch[i]=='u'||
+           ch[i]=='A'||ch[i]=='E'||ch[i]=='I'||ch[i]=='O'||ch[i]=='U'){
+            found = 1;
+            break;   // stop once vowel found
+        }
+    }
+
+    if(found)
+        cout<<"yes vowel are in the string";
+    else
+        cout<<"no vowel are not on the string";
+}
+
+int main(){
+    char str[20];
+    cout<<"enter the string : ";
+    cin>>str;
+
+    vowel(str);
+    return 0;
+}
+</xmp>
+<hr>
+<h2>OUTPUT: </h2>
+enter the string : hello
+
+yes vowel are in the string
+</pre>
+</ol>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html
